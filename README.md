@@ -1,1 +1,1 @@
-# nami-goda
+# nami
